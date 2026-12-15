@@ -1,0 +1,1029 @@
+/* ==============================================================================
+   PHYSICS SIMULATIONS FOLDER EXPLORER — /projects/
+   Modular, accessible, dark/light theme-aware & mobile-first responsive UI
+   ============================================================================== */
+
+/* Stats strip inside hero */
+.explorer-hero-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.explorer-stat-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.95rem;
+  border-radius: var(--radius-full);
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  backdrop-filter: blur(10px);
+}
+
+.explorer-stat-pill i {
+  color: var(--accent-cyan);
+  font-size: 0.85rem;
+}
+
+.explorer-stat-pill span {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+/* Main Explorer Section */
+.explorer-section {
+  padding: 2.5rem 0 4.5rem;
+}
+
+/* Sticky Toolbar: Search + View Switcher */
+.explorer-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 1rem 1.15rem;
+  margin-bottom: 1.75rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-md);
+  backdrop-filter: blur(14px);
+  box-shadow: var(--shadow-sm);
+}
+
+.explorer-search-wrap {
+  position: relative;
+  flex: 1 1 280px;
+  min-width: 0;
+}
+
+.explorer-search-icon {
+  position: absolute;
+  left: 0.95rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  pointer-events: none;
+}
+
+.explorer-search-input {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.65rem 2.6rem 0.65rem 2.55rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 0.94rem;
+  transition: var(--transition-normal);
+}
+
+.explorer-search-input::placeholder {
+  color: var(--text-muted);
+}
+
+.explorer-search-input:focus {
+  outline: none;
+  border-color: var(--accent-cyan);
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.18);
+}
+
+.explorer-search-clear {
+  position: absolute;
+  right: 0.55rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition-normal);
+}
+
+.explorer-search-clear.visible {
+  display: inline-flex;
+}
+
+.explorer-search-clear:hover {
+  background: var(--border-subtle);
+  color: var(--text-primary);
+}
+
+.explorer-view-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.explorer-segmented {
+  display: inline-flex;
+  padding: 3px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+
+.explorer-seg-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 38px;
+  padding: 0.4rem 0.85rem;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition-normal);
+  white-space: nowrap;
+}
+
+.explorer-seg-btn:hover {
+  color: var(--text-primary);
+}
+
+.explorer-seg-btn.active {
+  background: var(--gradient-brand);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(56, 189, 248, 0.25);
+}
+
+/* ==============================================================================
+   ROOT VIEW: PHYSICS CHAPTER FOLDERS GRID
+   ============================================================================== */
+
+.folder-section-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.25rem;
+}
+
+.folder-section-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.folder-section-title i {
+  color: var(--accent-cyan);
+}
+
+.folder-section-hint {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+.chapters-folder-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+  gap: 1.35rem;
+}
+
+.chapter-folder-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  width: 100%;
+  margin-top: 12px;
+  padding: 1.35rem 1.35rem 1.2rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: 0 var(--radius-md) var(--radius-md) var(--radius-md);
+  color: inherit;
+  font-family: inherit;
+  cursor: pointer;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.25s ease,
+              box-shadow 0.25s ease,
+              background-color 0.25s ease;
+  box-shadow: var(--shadow-card);
+}
+
+/* Folder tab silhouette on top-left */
+.chapter-folder-card::before {
+  content: "";
+  position: absolute;
+  top: -12px;
+  left: -1px;
+  width: 112px;
+  height: 12px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-bottom: none;
+  border-radius: 8px 10px 0 0;
+  transition: border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.chapter-folder-card::after {
+  content: "";
+  position: absolute;
+  top: -12px;
+  left: 10px;
+  width: 44px;
+  height: 3px;
+  border-radius: 99px;
+  background: var(--folder-accent, var(--accent-cyan));
+  opacity: 0.9;
+}
+
+.chapter-folder-card:hover,
+.chapter-folder-card:focus-visible {
+  transform: translateY(-4px);
+  border-color: var(--folder-accent, var(--border-glow));
+  background: var(--bg-card-hover);
+  box-shadow: 0 16px 34px -12px rgba(0, 0, 0, 0.45), 0 0 0 1px var(--folder-accent, var(--accent-cyan));
+  outline: none;
+}
+
+.chapter-folder-card:hover::before,
+.chapter-folder-card:focus-visible::before {
+  border-color: var(--folder-accent, var(--border-glow));
+  background: var(--bg-card-hover);
+}
+
+.folder-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.9rem;
+}
+
+.folder-icon-box {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  color: var(--folder-accent, var(--accent-cyan));
+  background: color-mix(in srgb, var(--folder-accent, #38bdf8) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--folder-accent, #38bdf8) 32%, transparent);
+  flex-shrink: 0;
+}
+
+.folder-meta-badges {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.folder-chapter-num {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding: 0.22rem 0.55rem;
+  border-radius: var(--radius-full);
+  color: var(--folder-accent, var(--accent-cyan));
+  background: color-mix(in srgb, var(--folder-accent, #38bdf8) 12%, transparent);
+}
+
+.folder-count-badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.22rem 0.6rem;
+  border-radius: var(--radius-full);
+  color: var(--text-secondary);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+
+.folder-card-title {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.45rem;
+  line-height: 1.35;
+}
+
+.folder-card-summary {
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  margin-bottom: 1rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.folder-subfolders-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+  margin-top: auto;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.subfolder-preview-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.subfolder-preview-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.subfolder-preview-name i {
+  color: var(--folder-accent, var(--accent-cyan));
+  font-size: 0.78rem;
+  opacity: 0.9;
+  flex-shrink: 0;
+}
+
+.subfolder-preview-count {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.folder-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.95rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--folder-accent, var(--accent-cyan));
+}
+
+.folder-card-footer i {
+  transition: transform 0.2s ease;
+}
+
+.chapter-folder-card:hover .folder-card-footer i {
+  transform: translateX(4px);
+}
+
+/* ==============================================================================
+   INSIDE FOLDER VIEW: BREADCRUMB, CHAPTER SWITCHER & SUBFOLDER PANELS
+   ============================================================================== */
+
+.folder-nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.25rem;
+}
+
+.folder-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 40px;
+  padding: 0.45rem 0.95rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-card);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition-normal);
+}
+
+.folder-back-btn:hover {
+  border-color: var(--accent-cyan);
+  color: var(--accent-cyan);
+}
+
+.folder-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+.folder-breadcrumb button {
+  border: none;
+  background: none;
+  color: var(--text-secondary);
+  font-family: inherit;
+  font-size: inherit;
+  cursor: pointer;
+  padding: 0;
+}
+
+.folder-breadcrumb button:hover {
+  color: var(--accent-cyan);
+  text-decoration: underline;
+}
+
+.folder-breadcrumb .crumb-current {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+/* Quick Chapter Switcher Strip (horizontally scrollable on mobile) */
+.chapter-quick-strip {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding-bottom: 0.4rem;
+  margin-bottom: 1.35rem;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+
+.chapter-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 36px;
+  padding: 0.35rem 0.8rem;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: var(--transition-normal);
+}
+
+.chapter-pill-btn:hover {
+  border-color: var(--accent-cyan);
+  color: var(--text-primary);
+}
+
+.chapter-pill-btn.active {
+  background: color-mix(in srgb, var(--pill-accent, #38bdf8) 18%, var(--bg-surface));
+  border-color: var(--pill-accent, var(--accent-cyan));
+  color: var(--text-primary);
+}
+
+.chapter-pill-num {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--pill-accent, var(--accent-cyan));
+}
+
+/* Active Chapter Banner */
+.active-chapter-banner {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  padding: 1.4rem 1.5rem;
+  margin-bottom: 1.4rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-left: 4px solid var(--folder-accent, var(--accent-cyan));
+}
+
+.active-chapter-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  flex: 1 1 320px;
+}
+
+.active-chapter-title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 0.3rem;
+  line-height: 1.3;
+}
+
+.active-chapter-desc {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  max-width: 68ch;
+}
+
+/* Subfolder Filter Tabs */
+.subfolder-tabs {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  overflow-x: auto;
+  padding-bottom: 0.35rem;
+  margin-bottom: 1.65rem;
+  -webkit-overflow-scrolling: touch;
+}
+
+.subfolder-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 40px;
+  padding: 0.45rem 0.95rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-card);
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: var(--transition-normal);
+}
+
+.subfolder-tab-btn:hover {
+  border-color: var(--accent-cyan);
+  color: var(--text-primary);
+}
+
+.subfolder-tab-btn.active {
+  background: var(--gradient-brand);
+  border-color: transparent;
+  color: #ffffff;
+}
+
+.subfolder-tab-count {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  padding: 0.1rem 0.42rem;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+/* Subfolder Panel */
+.subfolder-panel {
+  margin-bottom: 2.25rem;
+}
+
+.subfolder-panel:last-child {
+  margin-bottom: 0;
+}
+
+.subfolder-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 0.65rem;
+  margin-bottom: 1.1rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.subfolder-title-group {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-width: 0;
+}
+
+.subfolder-folder-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  color: var(--folder-accent, var(--accent-cyan));
+  background: color-mix(in srgb, var(--folder-accent, #38bdf8) 12%, transparent);
+  flex-shrink: 0;
+}
+
+.subfolder-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.subfolder-badge {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+/* ==============================================================================
+   SIMULATION CARDS GRID
+   ============================================================================== */
+
+.sim-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+  gap: 1.15rem;
+}
+
+.sim-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+  box-shadow: var(--shadow-sm);
+}
+
+.sim-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-glow);
+  box-shadow: var(--shadow-card);
+}
+
+.sim-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.65rem;
+}
+
+.sim-lang-pill {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.18rem 0.55rem;
+  border-radius: var(--radius-full);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  color: var(--accent-cyan);
+}
+
+.sim-live-dot {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--accent-emerald);
+}
+
+.sim-live-dot::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent-emerald);
+  box-shadow: 0 0 8px var(--accent-emerald);
+}
+
+.sim-card-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.38;
+  margin-bottom: 0.45rem;
+}
+
+.sim-card-desc {
+  font-size: 0.855rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  margin-bottom: 0.9rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.sim-topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.38rem;
+  margin-bottom: 1rem;
+  margin-top: auto;
+}
+
+.sim-topic-chip {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  padding: 0.18rem 0.5rem;
+  border-radius: 6px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-muted);
+}
+
+.sim-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.sim-btn-live,
+.sim-btn-code {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.42rem;
+  min-height: 38px;
+  padding: 0.45rem 0.85rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: var(--transition-normal);
+}
+
+.sim-btn-live {
+  flex: 1 1 auto;
+  background: var(--gradient-brand);
+  color: #ffffff;
+}
+
+.sim-btn-live:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+.sim-btn-code {
+  flex: 0 1 auto;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-card);
+  color: var(--text-primary);
+}
+
+.sim-btn-code:hover {
+  border-color: var(--accent-cyan);
+  color: var(--accent-cyan);
+}
+
+.sim-btn-code.full {
+  flex: 1 1 auto;
+}
+
+.sim-private-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  padding: 0.4rem 0.65rem;
+  border-radius: var(--radius-sm);
+  border: 1px dashed var(--border-subtle);
+}
+
+/* ==============================================================================
+   ALL-CHAPTERS ACCORDION VIEW & SEARCH RESULTS
+   ============================================================================== */
+
+.chapter-accordion {
+  margin-bottom: 1.25rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  overflow: hidden;
+}
+
+.chapter-accordion-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.1rem 1.35rem;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+  transition: background-color 0.2s ease;
+}
+
+.chapter-accordion-summary::-webkit-details-marker {
+  display: none;
+}
+
+.chapter-accordion-summary:hover {
+  background: var(--bg-card-hover);
+}
+
+.accordion-left {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  min-width: 0;
+}
+
+.accordion-chevron {
+  color: var(--text-muted);
+  transition: transform 0.22s ease;
+  flex-shrink: 0;
+}
+
+.chapter-accordion[open] .accordion-chevron {
+  transform: rotate(180deg);
+}
+
+.chapter-accordion-body {
+  padding: 0.5rem 1.35rem 1.4rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.search-status-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.25rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.search-status-bar strong {
+  color: var(--text-primary);
+}
+
+.explorer-empty {
+  text-align: center;
+  padding: 3rem 1.5rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  border: 1px dashed var(--border-card);
+}
+
+.explorer-empty i {
+  font-size: 2rem;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+}
+
+.explorer-empty h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.4rem;
+}
+
+.explorer-empty p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+/* ==============================================================================
+   FEATURED RESEARCH BANNER (BUET THESIS)
+   ============================================================================== */
+
+.featured-research-strip {
+  margin-top: 3rem;
+  padding: 1.5rem 1.65rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.featured-research-body {
+  flex: 1 1 360px;
+}
+
+.featured-research-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent-cyan);
+  margin-bottom: 0.45rem;
+}
+
+.featured-research-title {
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.4rem;
+}
+
+.featured-research-desc {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  max-width: 66ch;
+}
+
+.featured-research-actions {
+  display: flex;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+/* ==============================================================================
+   MOBILE RESPONSIVE REFINEMENTS
+   ============================================================================== */
+
+@media (max-width: 640px) {
+  .explorer-section {
+    padding: 1.75rem 0 3.25rem;
+  }
+
+  .explorer-toolbar {
+    padding: 0.85rem;
+    gap: 0.75rem;
+  }
+
+  .explorer-view-controls {
+    width: 100%;
+  }
+
+  .explorer-segmented {
+    width: 100%;
+  }
+
+  .explorer-seg-btn {
+    flex: 1 1 50%;
+    justify-content: center;
+    padding: 0.45rem 0.6rem;
+    font-size: 0.82rem;
+  }
+
+  .chapter-folder-card {
+    padding: 1.15rem;
+  }
+
+  .active-chapter-banner {
+    padding: 1.1rem;
+  }
+
+  .active-chapter-title {
+    font-size: 1.15rem;
+  }
+
+  .chapter-accordion-summary {
+    padding: 0.95rem 1rem;
+  }
+
+  .chapter-accordion-body {
+    padding: 0.5rem 1rem 1.1rem;
+  }
+
+  .sim-card {
+    padding: 1.05rem;
+  }
+
+  .sim-card-actions {
+    flex-wrap: wrap;
+  }
+
+  .sim-btn-live,
+  .sim-btn-code {
+    min-height: 42px;
+  }
+
+  .featured-research-strip {
+    padding: 1.2rem;
+  }
+
+  .featured-research-actions {
+    width: 100%;
+  }
+
+  .featured-research-actions a {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+}

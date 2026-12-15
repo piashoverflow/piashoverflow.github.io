@@ -6,15 +6,15 @@ layout: null
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Engineering Projects | Shamsuddin Piash</title>
-  <meta name="description" content="Computational mechanics, physics simulators, numerical ODE solvers, and open-source scientific tools by Shamsuddin Piash (@piashoverflow).">
+  <title>Physics Simulations &amp; Engineering Projects | Shamsuddin Piash</title>
+  <meta name="description" content="55 interactive Physics simulations organized by chapter folders & subfolders, plus computational mechanics and FEA research by Shamsuddin Piash (@piashoverflow).">
   <meta name="author" content="Shamsuddin Piash">
 
   <!-- OpenGraph / Social Meta -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://piashoverflow.github.io/projects/">
-  <meta property="og:title" content="Engineering Projects | Shamsuddin Piash">
-  <meta property="og:description" content="Open-source physics simulators, numerical ODE solvers, and FEA tools.">
+  <meta property="og:title" content="Physics Simulations &amp; Engineering Projects | Shamsuddin Piash">
+  <meta property="og:description" content="55 interactive Physics simulations sorted into 8 chapter folders and 16 subfolders, with live demos and source code.">
   <meta property="og:image" content="{{ '/assets/img/profile.jpg' | relative_url }}">
 
   <!-- Favicon & PWA -->
@@ -27,6 +27,7 @@ layout: null
   <!-- Fonts & Styles -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
   <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/projects-explorer.css' | relative_url }}">
 </head>
 <body>
 
@@ -71,9 +72,9 @@ layout: null
   <!-- Mobile Drawer -->
   <div class="mobile-nav-drawer" id="mobile-nav-drawer">
     <a href="{{ '/' | relative_url }}" class="nav-link">Home</a>
-    <a href="{{ '/research/' | relative_url }}" class="nav-link">Research & Thesis</a>
+    <a href="{{ '/research/' | relative_url }}" class="nav-link">Research &amp; Thesis</a>
     <a href="{{ '/projects/' | relative_url }}" class="nav-link active">Projects Catalog</a>
-    <a href="{{ '/teaching/' | relative_url }}" class="nav-link">Teaching & Pedagogy</a>
+    <a href="{{ '/teaching/' | relative_url }}" class="nav-link">Teaching &amp; Pedagogy</a>
     <a href="{{ '/cv/' | relative_url }}" class="nav-link">Curriculum Vitae</a>
     <a href="{{ '/#simulator' | relative_url }}" class="nav-link"><i class="fas fa-atom"></i> Interactive Simulator</a>
     <a href="{{ '/blogs/' | relative_url }}" class="nav-link blog-link"><i class="fas fa-pen-nib"></i> Read Blogs (/blogs)</a>
@@ -89,272 +90,95 @@ layout: null
           <span class="separator">/</span>
           <span class="active-crumb">Projects</span>
         </div>
-        <span class="section-tag"><i class="fas fa-code-branch"></i> Open Source & Computational Mechanics</span>
-        <h1 class="subpage-title">Engineering & Computational Projects</h1>
+        <span class="section-tag"><i class="fas fa-folder-tree"></i> Interactive Physics Labs &amp; Computational Mechanics</span>
+        <h1 class="subpage-title">Physics Simulations &amp; Engineering Projects</h1>
         <p class="subpage-lead">
-          Interactive physics simulators, numerical ODE integrators, finite element scripts, and scientific models developed with Python, NumPy, JavaScript, and HTML5 Canvas.
+          All interactive physics simulations organized neatly by chapter folders and topic subfolders — browse any chapter, filter by subfolder, or launch live interactive studios directly in your browser.
         </p>
+
+        <div class="explorer-hero-stats" aria-label="Catalog Summary">
+          <div class="explorer-stat-pill">
+            <i class="fas fa-folder"></i>
+            <strong id="stat-chapters">8</strong> <span>Physics Chapters</span>
+          </div>
+          <div class="explorer-stat-pill">
+            <i class="fas fa-folder-open"></i>
+            <strong id="stat-subfolders">16</strong> <span>Subfolders</span>
+          </div>
+          <div class="explorer-stat-pill">
+            <i class="fas fa-atom"></i>
+            <strong id="stat-simulations">55</strong> <span>Simulations</span>
+          </div>
+          <div class="explorer-stat-pill">
+            <i class="fas fa-play-circle"></i>
+            <strong id="stat-live">53</strong> <span>Live Web Demos</span>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- Projects Catalog Section -->
-    <section class="section">
+    <!-- Physics Chapter Folder Explorer -->
+    <section class="explorer-section">
       <div class="container">
 
-        <!-- Category Filter Buttons -->
-        <div class="project-filter-container">
-          <button class="project-filter-btn active" data-filter="all">
-            <i class="fas fa-th-large"></i> All Repositories (8+)
-          </button>
-          <button class="project-filter-btn" data-filter="sim">
-            <i class="fas fa-atom"></i> Physics Simulators
-          </button>
-          <button class="project-filter-btn" data-filter="fea">
-            <i class="fas fa-cubes"></i> Dynamics & Mechanics
-          </button>
-          <button class="project-filter-btn" data-filter="computational">
-            <i class="fas fa-calculator"></i> Energy & Numerical Analysis
-          </button>
+        <!-- Search & View Switcher Toolbar -->
+        <div class="explorer-toolbar" role="search">
+          <div class="explorer-search-wrap">
+            <i class="fas fa-search explorer-search-icon" aria-hidden="true"></i>
+            <input
+              type="search"
+              id="explorer-search-input"
+              class="explorer-search-input"
+              placeholder="Search simulations, chapters, or topics (e.g. pendulum, gravitation, gas, waves)..."
+              aria-label="Search physics simulations"
+              autocomplete="off"
+            >
+            <button type="button" id="explorer-search-clear" class="explorer-search-clear" aria-label="Clear search">
+              <i class="fas fa-times"></i>
+            </button>
+          </div>
+
+          <div class="explorer-view-controls">
+            <div class="explorer-segmented" role="group" aria-label="View Mode">
+              <button type="button" class="explorer-seg-btn active" data-view="folders" aria-pressed="true">
+                <i class="fas fa-folder"></i> Folders
+              </button>
+              <button type="button" class="explorer-seg-btn" data-view="expanded" aria-pressed="false">
+                <i class="fas fa-layer-group"></i> All Chapters
+              </button>
+            </div>
+          </div>
         </div>
 
-        <!-- Project Grid -->
-        <div class="projects-grid" id="project-catalog-grid">
-
-          <!-- 0. FGM Connecting Rod Optimization (Thesis & ASME Research) -->
-          <article class="project-card catalog-project-card tilt-card" data-category="fea">
-            <div class="project-badge-row">
-              <span class="project-tag">Undergraduate Thesis</span>
-              <span class="project-tag">ASME JMD</span>
-              <span class="project-tag">ANSYS FEA</span>
-            </div>
-            <h3 class="project-title">FGM Connecting Rod Optimization &amp; Spatial Gradation</h3>
-            <p class="project-desc">
-              Coupled thermo-mechanical FEA optimization (82,500+ nodes) across 45 material combinations using Wärtsilä 20 engine geometry. Implements 5 spatial gradation laws across an 8.85 mm transition layer, achieving +14.88% SF gain and -12.39% stress reduction.
-            </p>
-            <div class="project-equation" style="background: var(--bg-surface-elevated); padding: 0.6rem 0.8rem; border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-cyan); margin-bottom: 1rem;">
-              V₁(x) = (e^{βx/h} - 1)/(e^β - 1),  J = Σ w_i (R_i/R_{ref})²
-            </div>
-            <div class="project-tech-stack">
-              <span class="tech-pill">ANSYS Workbench</span>
-              <span class="tech-pill">SolidWorks</span>
-              <span class="tech-pill">Python</span>
-              <span class="tech-pill">SSE Optimization</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/piashoverflow/fgm-connecting-rod-optimization" class="project-link" target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-github"></i> Repository &amp; Scripts
-              </a>
-              <a href="{{ '/research/' | relative_url }}" class="project-link" style="color: var(--accent-cyan);">
-                <i class="fas fa-microscope"></i> Full Thesis Analysis
-              </a>
-            </div>
-          </article>
-
-          <!-- 1. Atwood Machine Physics Lab -->
-          <article class="project-card catalog-project-card tilt-card" data-category="sim">
-            <div class="project-badge-row">
-              <span class="project-tag">Cloud Simulation</span>
-              <span class="project-tag">RK4 ODE</span>
-            </div>
-            <h3 class="project-title">Atwood Machine Physics Lab</h3>
-            <p class="project-desc">
-              Interactive cloud-deployed simulator modeling coupled multi-body kinematics, string tension dynamics, pulley rotational inertia, and axle viscous friction via continuous 4th-order Runge-Kutta numerical integration.
-            </p>
-            <div class="project-equation" style="background: var(--bg-surface-elevated); padding: 0.6rem 0.8rem; border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-cyan); margin-bottom: 1rem;">
-              a = [(m₂ - m₁)g - μ(m₁ + m₂)g] / [m₁ + m₂ + I/R²]
-            </div>
-            <div class="project-tech-stack">
-              <span class="tech-pill">Vanilla JS</span>
-              <span class="tech-pill">HTML5 Canvas</span>
-              <span class="tech-pill">Vercel</span>
-              <span class="tech-pill">RK4 Integration</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/piashoverflow/atwood-machine-physics-lab" class="project-link" target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-github"></i> Repository
-              </a>
-              <a href="{{ '/#simulator' | relative_url }}" class="project-link" style="color: var(--accent-cyan);">
-                <i class="fas fa-play"></i> Run in Simulator
-              </a>
-            </div>
-          </article>
-
-          <!-- 2. Rocket Propulsion & Variable Mass Dynamics -->
-          <article class="project-card catalog-project-card tilt-card" data-category="sim">
-            <div class="project-badge-row">
-              <span class="project-tag">Aerospace Mechanics</span>
-              <span class="project-tag">Variable Mass</span>
-            </div>
-            <h3 class="project-title">Rocket Propulsion & Variable Mass Dynamics</h3>
-            <p class="project-desc">
-              Computational model simulating variable mass dynamics, fuel burn rates $\dot{m}(t)$, instantaneous thrust vectoring, atmospheric drag profiles, and multi-stage payload optimization based on the Tsiolkovsky rocket equation.
-            </p>
-            <div class="project-equation" style="background: var(--bg-surface-elevated); padding: 0.6rem 0.8rem; border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-cyan); margin-bottom: 1rem;">
-              Δv = v_e · ln(m₀ / m_f) - ∫ g·sin(θ) dt
-            </div>
-            <div class="project-tech-stack">
-              <span class="tech-pill">JavaScript</span>
-              <span class="tech-pill">Physics Engine</span>
-              <span class="tech-pill">Numerical ODE</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/piashoverflow/Rocket-Propulsion" class="project-link" target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-github"></i> Repository
-              </a>
-            </div>
-          </article>
-
-          <!-- 3. Rolling Motion Race on Inclined Planes -->
-          <article class="project-card catalog-project-card tilt-card" data-category="fea">
-            <div class="project-badge-row">
-              <span class="project-tag">Rotational Dynamics</span>
-              <span class="project-tag">Inertia Tensors</span>
-            </div>
-            <h3 class="project-title">Rolling Motion Race on Inclined Planes</h3>
-            <p class="project-desc">
-              Visual simulation comparing velocity and acceleration of diverse geometric bodies (Solid Sphere, Solid Cylinder, Hollow Sphere, Hoop) rolling without slipping down an inclined plane. Demonstrates kinetic energy partitioning into translational vs rotational modes.
-            </p>
-            <div class="project-equation" style="background: var(--bg-surface-elevated); padding: 0.6rem 0.8rem; border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-cyan); margin-bottom: 1rem;">
-              a = (g · sin θ) / [1 + I / (m · R²)]
-            </div>
-            <div class="project-tech-stack">
-              <span class="tech-pill">JavaScript</span>
-              <span class="tech-pill">Rigid Body Mechanics</span>
-              <span class="tech-pill">Kinematics</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/piashoverflow/Rolling-Motion-Race" class="project-link" target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-github"></i> Repository
-              </a>
-            </div>
-          </article>
-
-          <!-- 4. Vertical Circular Motion of Pendulum -->
-          <article class="project-card catalog-project-card tilt-card" data-category="sim">
-            <div class="project-badge-row">
-              <span class="project-tag">Non-Linear Dynamics</span>
-              <span class="project-tag">Phase Space</span>
-            </div>
-            <h3 class="project-title">Vertical Circular Motion of Non-Linear Pendulum</h3>
-            <p class="project-desc">
-              Complete dynamical modeling of a constrained pendulum in a vertical plane. Computes instantaneous tension, tangential acceleration, radial centripetal forces, and energy balance between kinetic and gravitational potential energy across 360 degrees.
-            </p>
-            <div class="project-equation" style="background: var(--bg-surface-elevated); padding: 0.6rem 0.8rem; border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-cyan); margin-bottom: 1rem;">
-              T(θ) = m · [g · cos θ + v(θ)² / L],  v_min = √(5gR)
-            </div>
-            <div class="project-tech-stack">
-              <span class="tech-pill">Canvas Engine</span>
-              <span class="tech-pill">Vector Calculus</span>
-              <span class="tech-pill">Energy Diagnostics</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/piashoverflow/Vertical-Circular-Motion" class="project-link" target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-github"></i> Repository
-              </a>
-            </div>
-          </article>
-
-          <!-- 5. Conservation of Mechanical Energy Verification -->
-          <article class="project-card catalog-project-card tilt-card" data-category="computational">
-            <div class="project-badge-row">
-              <span class="project-tag">Classical Mechanics</span>
-              <span class="project-tag">Path Independence</span>
-            </div>
-            <h3 class="project-title">Tracking Energy in Arbitrary Potential Wells</h3>
-            <p class="project-desc">
-              Numerical verification demonstrating mechanical energy conservation across diverse curvilinear paths. Validates path-independent work in conservative gravitational fields and characterizes non-conservative dissipation under Rayleigh dissipation functions.
-            </p>
-            <div class="project-equation" style="background: var(--bg-surface-elevated); padding: 0.6rem 0.8rem; border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-cyan); margin-bottom: 1rem;">
-              dE/dt = 0  ⇒  ∮ F_c · dr = 0
-            </div>
-            <div class="project-tech-stack">
-              <span class="tech-pill">Python</span>
-              <span class="tech-pill">NumPy</span>
-              <span class="tech-pill">Numerical Solvers</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/piashoverflow/Conservation-of-Mechanical-Energy" class="project-link" target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-github"></i> Repository
-              </a>
-            </div>
-          </article>
-
-          <!-- 6. Conservative vs Non-Conservative Force Field Analysis -->
-          <article class="project-card catalog-project-card tilt-card" data-category="computational">
-            <div class="project-badge-row">
-              <span class="project-tag">Vector Calculus</span>
-              <span class="project-tag">Field Theory</span>
-            </div>
-            <h3 class="project-title">Conservative &amp; Non-Conservative Force Fields</h3>
-            <p class="project-desc">
-              Analytical and numerical tests verifying force field curl conditions $\nabla \times \vec{F} = \vec{0}$. Evaluates closed-contour line integrals for inverse-square, electrostatic, spring, and viscous frictional damping fields.
-            </p>
-            <div class="project-equation" style="background: var(--bg-surface-elevated); padding: 0.6rem 0.8rem; border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-cyan); margin-bottom: 1rem;">
-              ∇ × F = 0  ⇔  F = -∇U
-            </div>
-            <div class="project-tech-stack">
-              <span class="tech-pill">Vector Fields</span>
-              <span class="tech-pill">Line Integrals</span>
-              <span class="tech-pill">Scientific Python</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/piashoverflow/Conservative-and-non-conservative-Force" class="project-link" target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-github"></i> Repository
-              </a>
-            </div>
-          </article>
-
-          <!-- 7. Work Done by Variable Forces Engine -->
-          <article class="project-card catalog-project-card tilt-card" data-category="computational">
-            <div class="project-badge-row">
-              <span class="project-tag">Numerical Quadrature</span>
-              <span class="project-tag">Work-Energy</span>
-            </div>
-            <h3 class="project-title">Work Done by Complex Force Fields</h3>
-            <p class="project-desc">
-              Engineered algorithms computing work done by spatially and temporally variable forces using adaptive Simpson's and trapezoidal numerical quadrature. Evaluates work performed under nonlinear spring stiffness $F(x) = k_1 x + k_2 x^3$ and magnetic repulsion.
-            </p>
-            <div class="project-equation" style="background: var(--bg-surface-elevated); padding: 0.6rem 0.8rem; border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-cyan); margin-bottom: 1rem;">
-              W = ∫_{x₁}^{x₂} F(x) dx = ΔK
-            </div>
-            <div class="project-tech-stack">
-              <span class="tech-pill">Numerical Methods</span>
-              <span class="tech-pill">Simpson's Rule</span>
-              <span class="tech-pill">JavaScript</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/piashoverflow/Workdone" class="project-link" target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-github"></i> Repository
-              </a>
-            </div>
-          </article>
-
-          <!-- 8. Banking of Roads & Centripetal Dynamics -->
-          <article class="project-card catalog-project-card tilt-card" data-category="fea">
-            <div class="project-badge-row">
-              <span class="project-tag">Transportation Mechanics</span>
-              <span class="project-tag">Friction Limits</span>
-            </div>
-            <h3 class="project-title">Dynamics of Banked Curved Roadways</h3>
-            <p class="project-desc">
-              Parametric engineering model evaluating super-elevation angle $\theta$, lateral tire friction limits $\mu_s$, and maximum non-skid vehicle velocity envelopes. Simulates slip vs skid instability regimes for highway curve geometry design.
-            </p>
-            <div class="project-equation" style="background: var(--bg-surface-elevated); padding: 0.6rem 0.8rem; border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-cyan); margin-bottom: 1rem;">
-              v_{max} = √[r · g · (tan θ + μ) / (1 - μ · tan θ)]
-            </div>
-            <div class="project-tech-stack">
-              <span class="tech-pill">Dynamics</span>
-              <span class="tech-pill">Geometric Modeling</span>
-              <span class="tech-pill">Friction Envelopes</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/piashoverflow/Banking-Of-Roads" class="project-link" target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-github"></i> Repository
-              </a>
-            </div>
-          </article>
-
+        <!-- Dynamic Chapter Folder Explorer Mount -->
+        <div id="physics-explorer-root" data-source="{{ '/assets/data/simulations.json' | relative_url }}">
+          <div class="explorer-empty">
+            <i class="fas fa-spinner fa-spin"></i>
+            <h3>Loading Physics Chapters...</h3>
+            <p>Organizing 55 simulations into chapter folders and subfolders.</p>
+          </div>
         </div>
+
+        <!-- Featured Undergraduate Thesis / Research Project -->
+        <aside class="featured-research-strip" aria-label="Featured Research Project">
+          <div class="featured-research-body">
+            <span class="featured-research-kicker">
+              <i class="fas fa-microscope"></i> Featured Undergraduate Thesis &middot; BUET ME &amp; ASME JMD
+            </span>
+            <h3 class="featured-research-title">FGM Connecting Rod Optimization &amp; Spatial Gradation</h3>
+            <p class="featured-research-desc">
+              Coupled thermo-mechanical FEA optimization (82,500+ nodes) across 45 material combinations using Wärtsilä 20 engine geometry — implementing 5 spatial gradation laws across an 8.85 mm transition layer (+14.88% safety factor gain, -12.39% stress reduction).
+            </p>
+          </div>
+          <div class="featured-research-actions">
+            <a href="{{ '/research/' | relative_url }}" class="btn-primary">
+              <i class="fas fa-microscope"></i> Full Thesis Analysis
+            </a>
+            <a href="https://github.com/piashoverflow/fgm-connecting-rod-optimization" class="btn-secondary" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-github"></i> Repository
+            </a>
+          </div>
+        </aside>
 
       </div>
     </section>
@@ -404,5 +228,6 @@ layout: null
 
   <!-- Scripts -->
   <script src="{{ '/assets/js/portfolio.js' | relative_url }}"></script>
+  <script src="{{ '/assets/js/projects-explorer.js' | relative_url }}"></script>
 </body>
 </html>

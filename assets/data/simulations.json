@@ -1,0 +1,1033 @@
+﻿{
+    "generatedAt":  "2026-12-15T21:27:08Z",
+    "totalChapters":  8,
+    "totalSubfolders":  16,
+    "totalSimulations":  55,
+    "totalLiveDemos":  53,
+    "chapters":  [
+                     {
+                         "id":  "01-measurement-and-kinematics",
+                         "number":  "01",
+                         "title":  "Measurement \u0026 Kinematics",
+                         "shortTitle":  "Measurement \u0026 Kinematics",
+                         "icon":  "fa-ruler-combined",
+                         "accent":  "#38bdf8",
+                         "summary":  "Precision laboratory instruments (Vernier calipers, screw gauge, spherometer, oscillation balance) and 1D kinematics.",
+                         "subfolders":  [
+                                            {
+                                                "id":  "precision-instruments",
+                                                "title":  "Precision Instruments \u0026 Lab Measurement",
+                                                "icon":  "fa-microscope",
+                                                "items":  [
+                                                              {
+                                                                  "repo":  "Vernier-Calipers-Precision-Measurement-Studio",
+                                                                  "title":  "Vernier Calipers \u0026 Precision Measurement Studio",
+                                                                  "description":  "Vernier Calipers \u0026 Precision Measurement Studio",
+                                                                  "liveUrl":  "https://vernier-calipers-hazel.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Vernier-Calipers-Precision-Measurement-Studio",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "measurement",
+                                                                                 "physics-lab",
+                                                                                 "vernier-calipers"
+                                                                             ],
+                                                                  "updatedAt":  "2026-12-06"
+                                                              },
+                                                              {
+                                                                  "repo":  "Screw-Gauge-Zero-Error-Measurement-Accuracy-Studio",
+                                                                  "title":  "Screw Gauge, Zero Error \u0026 Measurement Accuracy Studio",
+                                                                  "description":  "Screw Gauge, Zero Error \u0026 Measurement Accuracy Studio",
+                                                                  "liveUrl":  "https://screw-gauge.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Screw-Gauge-Zero-Error-Measurement-Accuracy-Studio",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "measurement",
+                                                                                 "physics-lab",
+                                                                                 "screw-gauge"
+                                                                             ],
+                                                                  "updatedAt":  "2026-12-06"
+                                                              },
+                                                              {
+                                                                  "repo":  "-",
+                                                                  "title":  "Spherometer Lab Simulator (স্ফেরোমিটার ল্যাব সিমুলেটর)",
+                                                                  "description":  "স্ফেরোমিটার ল্যাব সিমুলেটর",
+                                                                  "liveUrl":  "https://spherometer-lab.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/-",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "measurement",
+                                                                                 "physics-lab",
+                                                                                 "spherometer"
+                                                                             ],
+                                                                  "updatedAt":  "2026-11-30"
+                                                              },
+                                                              {
+                                                                  "repo":  "Determination-of-the-mass-of-an-object-using-a-balance-scale-via-the-oscillation-method",
+                                                                  "title":  "Mass Determination via Balance Scale Oscillation",
+                                                                  "description":  "Determination of the mass of an object using a balance scale via the oscillation method",
+                                                                  "liveUrl":  "https://mass-of-an-object-using-a-balance.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Determination-of-the-mass-of-an-object-using-a-balance-scale-via-the-oscillation-method",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "measurement",
+                                                                                 "oscillation",
+                                                                                 "physics-lab"
+                                                                             ],
+                                                                  "updatedAt":  "2026-12-10"
+                                                              }
+                                                          ]
+                                            },
+                                            {
+                                                "id":  "kinematics-1d",
+                                                "title":  "1D Kinematics, Graphs \u0026 Free Fall",
+                                                "icon":  "fa-gauge-high",
+                                                "items":  [
+                                                              {
+                                                                  "repo":  "Rest-Motion-Reference-Frames-Distance-Displacement-Speed-Velocity-Studio",
+                                                                  "title":  "Rest, Motion, Reference Frames \u0026 Velocity Studio",
+                                                                  "description":  "Rest, Motion, Reference Frames, Distance-Displacement \u0026 Speed-Velocity Studio",
+                                                                  "liveUrl":  "https://rest-motion-frame-velocity.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Rest-Motion-Reference-Frames-Distance-Displacement-Speed-Velocity-Studio",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "kinematics",
+                                                                                 "reference-frames",
+                                                                                 "velocity"
+                                                                             ],
+                                                                  "updatedAt":  "2026-12-10"
+                                                              },
+                                                              {
+                                                                  "repo":  "Acceleration-Equations-of-Motion-Motion-Graphs-Studio",
+                                                                  "title":  "Acceleration, Equations of Motion \u0026 Motion Graphs Studio",
+                                                                  "description":  "Acceleration, Equations of Motion \u0026 Motion Graphs Studio",
+                                                                  "liveUrl":  "https://acceleration-equations-of-motion.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Acceleration-Equations-of-Motion-Motion-Graphs-Studio",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "acceleration",
+                                                                                 "kinematics",
+                                                                                 "motion-graphs"
+                                                                             ],
+                                                                  "updatedAt":  "2026-12-13"
+                                                              },
+                                                              {
+                                                                  "repo":  "Falling-Bodies-Studio",
+                                                                  "title":  "Falling Bodies Studio",
+                                                                  "description":  "Falling Bodies Studio",
+                                                                  "liveUrl":  "https://falling-bodies-studio.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Falling-Bodies-Studio",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "free-fall",
+                                                                                 "gravity",
+                                                                                 "kinematics"
+                                                                             ],
+                                                                  "updatedAt":  "2026-12-13"
+                                                              }
+                                                          ]
+                                            }
+                                        ]
+                     },
+                     {
+                         "id":  "02-newtonian-mechanics",
+                         "number":  "02",
+                         "title":  "Newtonian \u0026 Rotational Mechanics",
+                         "shortTitle":  "Newtonian Mechanics",
+                         "icon":  "fa-gears",
+                         "accent":  "#818cf8",
+                         "summary":  "Coupled pulley systems, variable-mass rocket propulsion, banked highway curves, non-linear pendulums, and rolling dynamics.",
+                         "subfolders":  [
+                                            {
+                                                "id":  "multi-body-and-propulsion",
+                                                "title":  "Multi-Body \u0026 Variable Mass Dynamics",
+                                                "icon":  "fa-rocket",
+                                                "items":  [
+                                                              {
+                                                                  "repo":  "atwood-machine-physics-lab",
+                                                                  "title":  "Atwood Machine \u0026 Universal Pulley Physics Lab",
+                                                                  "description":  "High-fidelity interactive Atwood Machine \u0026 Universal Pulley Dynamics Lab with RK4 ODE numerical integration, real-time force vectors, and active state probe.",
+                                                                  "liveUrl":  "https://atwood-machine-physics-lab-if7v.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/atwood-machine-physics-lab",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "atwood-machine",
+                                                                                 "classical-mechanics",
+                                                                                 "ode-solver"
+                                                                             ],
+                                                                  "updatedAt":  "2026-09-21"
+                                                              },
+                                                              {
+                                                                  "repo":  "Rocket-Propulsion",
+                                                                  "title":  "Rocket Propulsion \u0026 Variable Mass Dynamics",
+                                                                  "description":  "Interactive aerospace mechanics simulation for the Tsiolkovsky rocket equation, variable mass dynamics, multi-stage optimization, and thrust vectoring.",
+                                                                  "liveUrl":  "https://rocket-propulsion-two.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Rocket-Propulsion",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "HTML",
+                                                                  "topics":  [
+                                                                                 "aerospace-engineering",
+                                                                                 "physics-engine",
+                                                                                 "rocket-propulsion"
+                                                                             ],
+                                                                  "updatedAt":  "2026-09-21"
+                                                              }
+                                                          ]
+                                            },
+                                            {
+                                                "id":  "circular-and-rotational",
+                                                "title":  "Circular \u0026 Rigid-Body Dynamics",
+                                                "icon":  "fa-circle-notch",
+                                                "items":  [
+                                                              {
+                                                                  "repo":  "Banking-Of-Roads",
+                                                                  "title":  "Banking of Roads \u0026 Centripetal Friction Limits",
+                                                                  "description":  "Interactive transportation mechanics simulation for highway curve super-elevation, lateral tire friction limits, and non-skid velocity envelopes.",
+                                                                  "liveUrl":  "https://banking-of-roads.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Banking-Of-Roads",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "centripetal-force",
+                                                                                 "vehicle-dynamics",
+                                                                                 "banking-of-roads"
+                                                                             ],
+                                                                  "updatedAt":  "2026-09-21"
+                                                              },
+                                                              {
+                                                                  "repo":  "Vertical-Circular-Motion",
+                                                                  "title":  "Vertical Circular Motion of Non-Linear Pendulum",
+                                                                  "description":  "Interactive physics simulation modeling non-linear vertical circular pendulum motion, string tension dynamics, and slackening parabolic arcs.",
+                                                                  "liveUrl":  "https://vertical-circular-motion.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Vertical-Circular-Motion",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "circular-motion",
+                                                                                 "energy-conservation",
+                                                                                 "pendulum-dynamics"
+                                                                             ],
+                                                                  "updatedAt":  "2026-09-21"
+                                                              },
+                                                              {
+                                                                  "repo":  "Rolling-Motion-Race",
+                                                                  "title":  "Rolling Motion Race \u0026 Moment of Inertia",
+                                                                  "description":  "Interactive rigid-body dynamics simulation analyzing moment of inertia tensors and kinetic energy partitioning for objects rolling down an incline.",
+                                                                  "liveUrl":  "https://rolling-motion-race.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Rolling-Motion-Race",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "moment-of-inertia",
+                                                                                 "rotational-dynamics",
+                                                                                 "rigid-body-mechanics"
+                                                                             ],
+                                                                  "updatedAt":  "2026-09-21"
+                                                              }
+                                                          ]
+                                            }
+                                        ]
+                     },
+                     {
+                         "id":  "03-work-energy-and-power",
+                         "number":  "03",
+                         "title":  "Work, Energy \u0026 Power",
+                         "shortTitle":  "Work, Energy \u0026 Power",
+                         "icon":  "fa-bolt",
+                         "accent":  "#fbbf24",
+                         "summary":  "Variable force work integrals, Work-Energy Theorem, curl verification of force fields, mechanical energy conservation, and center of mass.",
+                         "subfolders":  [
+                                            {
+                                                "id":  "work-and-force-fields",
+                                                "title":  "Work \u0026 Force Field Analysis",
+                                                "icon":  "fa-arrows-left-right",
+                                                "items":  [
+                                                              {
+                                                                  "repo":  "Workdone",
+                                                                  "title":  "Work Done by Variable \u0026 Rotational Forces",
+                                                                  "description":  "Interactive physics workbench for force-displacement vector decomposition W = F·s·cosθ, rotational torque work, lawn roller push vs pull, and variable force integrals.",
+                                                                  "liveUrl":  "https://workdone-virid.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Workdone",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "calculus",
+                                                                                 "numerical-integration",
+                                                                                 "work-energy"
+                                                                             ],
+                                                                  "updatedAt":  "2026-09-21"
+                                                              },
+                                                              {
+                                                                  "repo":  "Work-Energy-Theorom",
+                                                                  "title":  "Work-Energy Theorem Studio (W_net = ΔK)",
+                                                                  "description":  "Interactive high-precision physics simulation for the Work-Energy Theorem (W_net = ΔK) with 6 core physics modules, real-time 2D canvas, and bilingual telemetry.",
+                                                                  "liveUrl":  "https://simulations-beige.vercel.app",
+                                                                  "repoUrl":  null,
+                                                                  "isPrivate":  true,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "projectile-motion",
+                                                                                 "numerical-mechanics",
+                                                                                 "pile-driver"
+                                                                             ],
+                                                                  "updatedAt":  "2026-09-21"
+                                                              },
+                                                              {
+                                                                  "repo":  "Conservative-and-non-conservative-Force",
+                                                                  "title":  "Conservative \u0026 Non-Conservative Force Fields",
+                                                                  "description":  "Mathematical proof solver and interactive simulation verifying force field curl conditions, path independence, and non-conservative dissipation integrals.",
+                                                                  "liveUrl":  "https://conservative-and-non-conservative-f.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Conservative-and-non-conservative-Force",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "curl-test",
+                                                                                 "energy-dissipation",
+                                                                                 "force-fields"
+                                                                             ],
+                                                                  "updatedAt":  "2026-09-21"
+                                                              }
+                                                          ]
+                                            },
+                                            {
+                                                "id":  "energy-and-com",
+                                                "title":  "Energy Conservation \u0026 Center of Mass",
+                                                "icon":  "fa-chart-area",
+                                                "items":  [
+                                                              {
+                                                                  "repo":  "Conservation-of-Mechanical-Energy",
+                                                                  "title":  "Conservation of Mechanical Energy",
+                                                                  "description":  "Interactive computational mechanics simulator demonstrating mechanical energy conservation across free fall, vertical throw, and projectile motion.",
+                                                                  "liveUrl":  "https://conservation-of-mechanical-energy-gold.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Conservation-of-Mechanical-Energy",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "energy-conservation",
+                                                                                 "kinematics",
+                                                                                 "potential-wells"
+                                                                             ],
+                                                                  "updatedAt":  "2026-09-21"
+                                                              },
+                                                              {
+                                                                  "repo":  "Displacement-of-COM",
+                                                                  "title":  "Displacement of Center of Mass \u0026 Pump Efficiency",
+                                                                  "description":  "Interactive physics simulation modeling discrete/continuous Center of Mass shift, reservoir water pumping work, and pump mechanical efficiency.",
+                                                                  "liveUrl":  "https://displacement-of-center-of-mass.vercel.app",
+                                                                  "repoUrl":  null,
+                                                                  "isPrivate":  true,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "center-of-mass",
+                                                                                 "fluid-mechanics",
+                                                                                 "pump-efficiency"
+                                                                             ],
+                                                                  "updatedAt":  "2026-09-21"
+                                                              }
+                                                          ]
+                                            }
+                                        ]
+                     },
+                     {
+                         "id":  "04-gravitation-and-orbital-mechanics",
+                         "number":  "04",
+                         "title":  "Gravitation \u0026 Orbital Mechanics",
+                         "shortTitle":  "Gravitation \u0026 Orbits",
+                         "icon":  "fa-earth-americas",
+                         "accent":  "#2dd4bf",
+                         "summary":  "Kepler\u0027s laws, variation of g across Earth\u0027s geophysics, gravitational fields \u0026 potential shells, escape velocity, and satellite orbits.",
+                         "subfolders":  [
+                                            {
+                                                "id":  "gravitation-studios",
+                                                "title":  "Interactive Gravitation Studios",
+                                                "icon":  "fa-satellite",
+                                                "items":  [
+                                                              {
+                                                                  "repo":  "Kepler-s-Law",
+                                                                  "title":  "Kepler\u0027s Laws of Planetary Motion",
+                                                                  "description":  "Kepler\u0027s Law explained",
+                                                                  "liveUrl":  "https://kepler-orbital-laws.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Kepler-s-Law",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "gravitation",
+                                                                                 "keplers-laws",
+                                                                                 "orbital-mechanics"
+                                                                             ],
+                                                                  "updatedAt":  "2026-10-21"
+                                                              },
+                                                              {
+                                                                  "repo":  "Variation-of-g",
+                                                                  "title":  "Variation of Gravity (g) Studio",
+                                                                  "description":  "Variation of g",
+                                                                  "liveUrl":  "https://variation-of-g.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Variation-of-g",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "geophysics",
+                                                                                 "gravitation",
+                                                                                 "variation-of-g"
+                                                                             ],
+                                                                  "updatedAt":  "2026-10-24"
+                                                              },
+                                                              {
+                                                                  "repo":  "Gravitational-Field-Intensity",
+                                                                  "title":  "Gravitational Field Intensity",
+                                                                  "description":  "Gravitational Field Intensity",
+                                                                  "liveUrl":  "https://gravitaional-field-intensity.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Gravitational-Field-Intensity",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "gravitation",
+                                                                                 "gravitational-field"
+                                                                             ],
+                                                                  "updatedAt":  "2026-10-24"
+                                                              },
+                                                              {
+                                                                  "repo":  "Gravitational-Potential-Gradient-and-Spheres",
+                                                                  "title":  "Gravitational Potential Gradient \u0026 Spheres",
+                                                                  "description":  "Gravitational Potential Gradient and Spheres",
+                                                                  "liveUrl":  "https://gravitational-potential-gradient-an.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Gravitational-Potential-Gradient-and-Spheres",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "HTML",
+                                                                  "topics":  [
+                                                                                 "gravitation",
+                                                                                 "gravitational-potential",
+                                                                                 "shell-theorem"
+                                                                             ],
+                                                                  "updatedAt":  "2026-10-31"
+                                                              },
+                                                              {
+                                                                  "repo":  "Newton-s-Canon-and-Understanding-Escape-Velocity",
+                                                                  "title":  "Newton\u0027s Cannon \u0026 Escape Velocity",
+                                                                  "description":  "Newton\u0027s Canon and Understanding Escape Velocity",
+                                                                  "liveUrl":  "https://newton-canon-and-escape-velocity-rho.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Newton-s-Canon-and-Understanding-Escape-Velocity",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "escape-velocity",
+                                                                                 "gravitation",
+                                                                                 "orbital-mechanics"
+                                                                             ],
+                                                                  "updatedAt":  "2026-10-21"
+                                                              },
+                                                              {
+                                                                  "repo":  "satellite",
+                                                                  "title":  "Satellite Orbits \u0026 Hohmann Transfer",
+                                                                  "description":  "satellite",
+                                                                  "liveUrl":  "https://satellitehohmann-transfer-orbit.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/satellite",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "gravitation",
+                                                                                 "orbital-mechanics",
+                                                                                 "satellite-orbits"
+                                                                             ],
+                                                                  "updatedAt":  "2026-10-31"
+                                                              }
+                                                          ]
+                                            },
+                                            {
+                                                "id":  "gravitation-p-series",
+                                                "title":  "Gravitation Lecture Series (P-37 to P-42)",
+                                                "icon":  "fa-layer-group",
+                                                "items":  [
+                                                              {
+                                                                  "repo":  "P-37-Gravitation-Falling-Bodies-Kepler",
+                                                                  "title":  "P-37: Gravitation, Falling Bodies \u0026 Kepler",
+                                                                  "description":  "Interactive physics simulation of Galileo\u0027s falling bodies, Kepler\u0027s 3 planetary laws, vector gravitation, and the equivalence principle.",
+                                                                  "liveUrl":  "https://p-37-gravitation-falling-bodies-kep.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/P-37-Gravitation-Falling-Bodies-Kepler",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "gravitation",
+                                                                                 "keplers-laws",
+                                                                                 "falling-bodies"
+                                                                             ],
+                                                                  "updatedAt":  "2026-09-22"
+                                                              },
+                                                              {
+                                                                  "repo":  "P-38-Variation-Of-G-Geophysics",
+                                                                  "title":  "P-38: Variation of g \u0026 Geophysics",
+                                                                  "description":  "Interactive geophysics simulation modeling altitude, depth, oblate Earth shape, and diurnal rotation variations of gravity g.",
+                                                                  "liveUrl":  "https://p-38-variation-of-g-geophysics.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/P-38-Variation-Of-G-Geophysics",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "geophysics",
+                                                                                 "gravitation",
+                                                                                 "variation-of-g"
+                                                                             ],
+                                                                  "updatedAt":  "2026-09-21"
+                                                              },
+                                                              {
+                                                                  "repo":  "P-39-Center-Of-Gravity-Field-Intensity",
+                                                                  "title":  "P-39: Center of Gravity \u0026 Field Intensity",
+                                                                  "description":  "Interactive physics simulation of gravitational field lines, vector superposition, Lagrange L1 null point, and center of gravity divergence.",
+                                                                  "liveUrl":  "https://p-39-center-of-gravity-field-intens.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/P-39-Center-Of-Gravity-Field-Intensity",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "gravitation",
+                                                                                 "gravitational-field",
+                                                                                 "lagrange-points"
+                                                                             ],
+                                                                  "updatedAt":  "2026-09-21"
+                                                              },
+                                                              {
+                                                                  "repo":  "P-40-Gravitational-Potential-Spheres",
+                                                                  "title":  "P-40: Gravitational Potential \u0026 Spheres",
+                                                                  "description":  "Interactive physics simulation of gravitational potential wells, hollow shell theorem, solid sphere theorem, and diametric Earth tunnel SHM.",
+                                                                  "liveUrl":  "https://p-40-gravitational-potential-sphere.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/P-40-Gravitational-Potential-Spheres",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "gravitation",
+                                                                                 "gravitational-potential",
+                                                                                 "shell-theorem"
+                                                                             ],
+                                                                  "updatedAt":  "2026-09-21"
+                                                              },
+                                                              {
+                                                                  "repo":  "P-41-Escape-Velocity-Orbital-Mechanics",
+                                                                  "title":  "P-41: Escape Velocity \u0026 Orbital Mechanics",
+                                                                  "description":  "Interactive physics simulation of escape velocity, Newton\u0027s cannonball conic sections, atmospheric retention, and the Newton-Kepler bridge.",
+                                                                  "liveUrl":  "https://p-41-escape-velocity-orbital-mechan.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/P-41-Escape-Velocity-Orbital-Mechanics",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "escape-velocity",
+                                                                                 "gravitation",
+                                                                                 "orbital-mechanics"
+                                                                             ],
+                                                                  "updatedAt":  "2026-09-21"
+                                                              },
+                                                              {
+                                                                  "repo":  "P-42-Satellite-Motion-Geostationary-Polar",
+                                                                  "title":  "P-42: Satellite Motion (Geostationary \u0026 Polar)",
+                                                                  "description":  "Interactive physics simulation of satellite orbital kinematics, Bangabandhu Satellite-1, polar orbits, orbital weightlessness, and gravimetry.",
+                                                                  "liveUrl":  "https://p-42-satellite-motion-geostationary.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/P-42-Satellite-Motion-Geostationary-Polar",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "gravitation",
+                                                                                 "orbital-mechanics",
+                                                                                 "satellite-orbits"
+                                                                             ],
+                                                                  "updatedAt":  "2026-09-22"
+                                                              }
+                                                          ]
+                                            }
+                                        ]
+                     },
+                     {
+                         "id":  "05-properties-of-matter-and-fluids",
+                         "number":  "05",
+                         "title":  "Properties of Matter \u0026 Fluids",
+                         "shortTitle":  "Matter \u0026 Fluids",
+                         "icon":  "fa-droplet",
+                         "accent":  "#06b6d4",
+                         "summary":  "Intermolecular potentials, Hooke\u0027s law \u0026 Poisson\u0027s ratio, surface tension, capillarity, Stokes\u0027 viscosity, and Navier-Stokes flow regimes.",
+                         "subfolders":  [
+                                            {
+                                                "id":  "elasticity-and-molecular",
+                                                "title":  "Elasticity \u0026 Intermolecular Forces",
+                                                "icon":  "fa-cubes",
+                                                "items":  [
+                                                              {
+                                                                  "repo":  "Intermolecular-Interaction",
+                                                                  "title":  "Intermolecular Interaction Studio",
+                                                                  "description":  "Intermolecular Interaction",
+                                                                  "liveUrl":  "https://intermolecular-interactions.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Intermolecular-Interaction",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "molecular-physics",
+                                                                                 "intermolecular-forces",
+                                                                                 "properties-of-matter"
+                                                                             ],
+                                                                  "updatedAt":  "2026-11-04"
+                                                              },
+                                                              {
+                                                                  "repo":  "Elasticity-Hooke-s-Law-Deformation-Dynamics-Studio",
+                                                                  "title":  "Elasticity, Hooke\u0027s Law \u0026 Deformation Dynamics",
+                                                                  "description":  "Elasticity, Hooke\u0027s Law \u0026 Deformation Dynamics Studio",
+                                                                  "liveUrl":  "https://elasticity-hookes-law-and-deformati-mu.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Elasticity-Hooke-s-Law-Deformation-Dynamics-Studio",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "elasticity",
+                                                                                 "hookes-law",
+                                                                                 "solid-mechanics"
+                                                                             ],
+                                                                  "updatedAt":  "2026-11-12"
+                                                              },
+                                                              {
+                                                                  "repo":  "Poisson-s-Ratio-Elastic-Potential-Energy-",
+                                                                  "title":  "Poisson\u0027s Ratio \u0026 Elastic Potential Energy",
+                                                                  "description":  "Poisson\u0027s Ratio \u0026 Elastic Potential Energy",
+                                                                  "liveUrl":  "https://poisson-ratio-and-elastic-potential.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Poisson-s-Ratio-Elastic-Potential-Energy-",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "elasticity",
+                                                                                 "poissons-ratio",
+                                                                                 "solid-mechanics"
+                                                                             ],
+                                                                  "updatedAt":  "2026-11-10"
+                                                              }
+                                                          ]
+                                            },
+                                            {
+                                                "id":  "surface-tension-and-fluids",
+                                                "title":  "Surface Tension \u0026 Fluid Dynamics",
+                                                "icon":  "fa-water",
+                                                "items":  [
+                                                              {
+                                                                  "repo":  "Master-Surface-Tension-Molecular-Physics",
+                                                                  "title":  "Master Surface Tension \u0026 Molecular Physics",
+                                                                  "description":  "Master Surface Tension \u0026 Molecular Physics",
+                                                                  "liveUrl":  "https://master-surface-tension-molecular-ph.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Master-Surface-Tension-Molecular-Physics",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "fluid-mechanics",
+                                                                                 "molecular-physics",
+                                                                                 "surface-tension"
+                                                                             ],
+                                                                  "updatedAt":  "2026-11-11"
+                                                              },
+                                                              {
+                                                                  "repo":  "Capillarity-Meniscus-Curvature-Jurin-s-Law-Studio",
+                                                                  "title":  "Capillarity, Meniscus Curvature \u0026 Jurin\u0027s Law",
+                                                                  "description":  "Capillarity, Meniscus Curvature \u0026 Jurin\u0027s Law Studio",
+                                                                  "liveUrl":  "https://capillarity-meniscus-curvature-juri.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Capillarity-Meniscus-Curvature-Jurin-s-Law-Studio",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "capillarity",
+                                                                                 "fluid-mechanics",
+                                                                                 "surface-tension"
+                                                                             ],
+                                                                  "updatedAt":  "2026-11-12"
+                                                              },
+                                                              {
+                                                                  "repo":  "Viscosity-Stokes-Law",
+                                                                  "title":  "Viscosity \u0026 Stokes\u0027 Law",
+                                                                  "description":  "Viscosity \u0026 Stokes\u0027 Law",
+                                                                  "liveUrl":  "https://viscosity-and-stokes-law.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Viscosity-Stokes-Law",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "fluid-mechanics",
+                                                                                 "stokes-law",
+                                                                                 "viscosity"
+                                                                             ],
+                                                                  "updatedAt":  "2026-11-10"
+                                                              },
+                                                              {
+                                                                  "repo":  "Navier-Stokes-Flow-Studio-Laminar-Transitional-Turbulent-Dynamics",
+                                                                  "title":  "Navier-Stokes Flow Studio (Laminar to Turbulent)",
+                                                                  "description":  "Navier-Stokes Flow Studio: Laminar, Transitional \u0026 Turbulent Dynamics",
+                                                                  "liveUrl":  "https://navier-stokes-flow-laminer-vs-turbu.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Navier-Stokes-Flow-Studio-Laminar-Transitional-Turbulent-Dynamics",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "fluid-mechanics",
+                                                                                 "navier-stokes",
+                                                                                 "reynolds-number"
+                                                                             ],
+                                                                  "updatedAt":  "2026-11-12"
+                                                              }
+                                                          ]
+                                            }
+                                        ]
+                     },
+                     {
+                         "id":  "06-periodic-motion-and-shm",
+                         "number":  "06",
+                         "title":  "Periodic Motion \u0026 SHM",
+                         "shortTitle":  "Periodic Motion \u0026 SHM",
+                         "icon":  "fa-wave-square",
+                         "accent":  "#a855f7",
+                         "summary":  "Simple harmonic oscillation, circular projection phase, phase-space kinematic graphs, energy transformation, springs, and pendulums.",
+                         "subfolders":  [
+                                            {
+                                                "id":  "shm-kinematics-and-energy",
+                                                "title":  "SHM Kinematics, Phase \u0026 Energy",
+                                                "icon":  "fa-chart-line",
+                                                "items":  [
+                                                              {
+                                                                  "repo":  "Periodic-Motion-Oscillation-Ideal-Spring-SHM-Studio",
+                                                                  "title":  "Periodic Motion, Oscillation \u0026 Ideal Spring SHM",
+                                                                  "description":  "Periodic Motion, Oscillation \u0026 Ideal Spring SHM Studio",
+                                                                  "liveUrl":  "https://periodic-motion-ideal-spring-shm.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Periodic-Motion-Oscillation-Ideal-Spring-SHM-Studio",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "periodic-motion",
+                                                                                 "shm",
+                                                                                 "spring-oscillation"
+                                                                             ],
+                                                                  "updatedAt":  "2026-11-12"
+                                                              },
+                                                              {
+                                                                  "repo":  "Circular-Motion-Projection-Phase-SHM-Kinematics-Studio",
+                                                                  "title":  "Circular Motion Projection, Phase \u0026 SHM Kinematics",
+                                                                  "description":  "Circular Motion Projection, Phase \u0026 SHM Kinematics Studio",
+                                                                  "liveUrl":  "https://circular-motion-projection-phase-ki.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Circular-Motion-Projection-Phase-SHM-Kinematics-Studio",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "circular-motion",
+                                                                                 "periodic-motion",
+                                                                                 "shm"
+                                                                             ],
+                                                                  "updatedAt":  "2026-11-12"
+                                                              },
+                                                              {
+                                                                  "repo":  "SHM-Kinematic-Graphs-Phase-Space-Dynamics-Studio",
+                                                                  "title":  "SHM Kinematic Graphs \u0026 Phase-Space Dynamics",
+                                                                  "description":  "SHM Kinematic Graphs \u0026 Phase-Space Dynamics Studio",
+                                                                  "liveUrl":  null,
+                                                                  "repoUrl":  "https://github.com/piashoverflow/SHM-Kinematic-Graphs-Phase-Space-Dynamics-Studio",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "periodic-motion",
+                                                                                 "phase-space",
+                                                                                 "shm"
+                                                                             ],
+                                                                  "updatedAt":  "2026-11-12"
+                                                              },
+                                                              {
+                                                                  "repo":  "SHM-Energy-Conservation-Transformation-Graphs-Studio",
+                                                                  "title":  "SHM Energy Conservation \u0026 Transformation Graphs",
+                                                                  "description":  "SHM Energy Conservation, Transformation \u0026 Graphs Studio",
+                                                                  "liveUrl":  "https://shm-energy-conservation-transformat.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/SHM-Energy-Conservation-Transformation-Graphs-Studio",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "energy-conservation",
+                                                                                 "periodic-motion",
+                                                                                 "shm"
+                                                                             ],
+                                                                  "updatedAt":  "2026-11-12"
+                                                              }
+                                                          ]
+                                            },
+                                            {
+                                                "id":  "springs-and-pendulums",
+                                                "title":  "Spring \u0026 Pendulum Systems",
+                                                "icon":  "fa-stopwatch",
+                                                "items":  [
+                                                              {
+                                                                  "repo":  "Vertical-Spring-Combined-Springs-Simple-Pendulum-Dynamics-Studio",
+                                                                  "title":  "Vertical Spring, Combined Springs \u0026 Pendulum Dynamics",
+                                                                  "description":  "Vertical Spring, Combined Springs \u0026 Simple Pendulum Dynamics Studio",
+                                                                  "liveUrl":  "https://vertical-and-combined-springs-simpl.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Vertical-Spring-Combined-Springs-Simple-Pendulum-Dynamics-Studio",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "shm",
+                                                                                 "simple-pendulum",
+                                                                                 "spring-oscillation"
+                                                                             ],
+                                                                  "updatedAt":  "2026-11-12"
+                                                              },
+                                                              {
+                                                                  "repo":  "Simple-Pendulum-Applications-Gravity-Seconds-Pendulum-Studio",
+                                                                  "title":  "Simple Pendulum Applications \u0026 Seconds Pendulum",
+                                                                  "description":  "Simple Pendulum Applications, Gravity \u0026 Seconds Pendulum Studio",
+                                                                  "liveUrl":  "https://second-pendulum-gravity-lift-temp-e.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Simple-Pendulum-Applications-Gravity-Seconds-Pendulum-Studio",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "periodic-motion",
+                                                                                 "shm",
+                                                                                 "simple-pendulum"
+                                                                             ],
+                                                                  "updatedAt":  "2026-11-12"
+                                                              }
+                                                          ]
+                                            }
+                                        ]
+                     },
+                     {
+                         "id":  "07-waves-and-acoustics",
+                         "number":  "07",
+                         "title":  "Waves \u0026 Acoustics",
+                         "shortTitle":  "Waves \u0026 Acoustics",
+                         "icon":  "fa-volume-high",
+                         "accent":  "#f43f5e",
+                         "summary":  "Transverse \u0026 longitudinal waves, progressive wave equations, standing wave interference, acoustic beats, resonance, sonometer \u0026 organ pipes.",
+                         "subfolders":  [
+                                            {
+                                                "id":  "wave-mechanics-and-interference",
+                                                "title":  "Wave Mechanics \u0026 Interference",
+                                                "icon":  "fa-water",
+                                                "items":  [
+                                                              {
+                                                                  "repo":  "Wave-Mechanics-Transverse-vs-Longitudinal-Medium-Transition-Studio",
+                                                                  "title":  "Wave Mechanics: Transverse vs Longitudinal",
+                                                                  "description":  "Wave Mechanics, Transverse vs Longitudinal \u0026 Medium Transition Studio",
+                                                                  "liveUrl":  "https://wave-mechanics-classification-mediu.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Wave-Mechanics-Transverse-vs-Longitudinal-Medium-Transition-Studio",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "wave-mechanics",
+                                                                                 "waves",
+                                                                                 "transverse-waves"
+                                                                             ],
+                                                                  "updatedAt":  "2026-11-14"
+                                                              },
+                                                              {
+                                                                  "repo":  "Progressive-Waves-Wave-Equations-Phase-Path-Difference-Studio",
+                                                                  "title":  "Progressive Waves, Phase \u0026 Path Difference",
+                                                                  "description":  "Progressive Waves, Wave Equations \u0026 Phase-Path Difference Studio",
+                                                                  "liveUrl":  "https://progressive-waves-wave-equations-ph.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Progressive-Waves-Wave-Equations-Phase-Path-Difference-Studio",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "wave-mechanics",
+                                                                                 "waves",
+                                                                                 "progressive-waves"
+                                                                             ],
+                                                                  "updatedAt":  "2026-11-14"
+                                                              },
+                                                              {
+                                                                  "repo":  "Wave-Superposition-Interference-Standing-Waves-Studio",
+                                                                  "title":  "Wave Superposition, Interference \u0026 Standing Waves",
+                                                                  "description":  "Wave Superposition, Interference \u0026 Standing Waves Studio",
+                                                                  "liveUrl":  "https://wave-superposition-standing-waves.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Wave-Superposition-Interference-Standing-Waves-Studio",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "interference",
+                                                                                 "standing-waves",
+                                                                                 "waves"
+                                                                             ],
+                                                                  "updatedAt":  "2026-11-14"
+                                                              }
+                                                          ]
+                                            },
+                                            {
+                                                "id":  "acoustics-and-resonance",
+                                                "title":  "Acoustics, Beats \u0026 Resonance",
+                                                "icon":  "fa-music",
+                                                "items":  [
+                                                              {
+                                                                  "repo":  "Beats-Acoustic-Superposition-Unknown-Frequency-Lab",
+                                                                  "title":  "Beats, Acoustic Superposition \u0026 Unknown Frequency Lab",
+                                                                  "description":  "Beats, Acoustic Superposition \u0026 Unknown Frequency Lab",
+                                                                  "liveUrl":  "https://beats-acoustic-superposition.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Beats-Acoustic-Superposition-Unknown-Frequency-Lab",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "acoustics",
+                                                                                 "beats",
+                                                                                 "waves"
+                                                                             ],
+                                                                  "updatedAt":  "2026-11-14"
+                                                              },
+                                                              {
+                                                                  "repo":  "Forced-Vibration-Resonance-Decibel-Scale-Harmonic-Acoustics-Studio",
+                                                                  "title":  "Forced Vibration, Resonance \u0026 Decibel Scale",
+                                                                  "description":  "Forced Vibration, Resonance, Decibel Scale \u0026 Harmonic Acoustics Studio",
+                                                                  "liveUrl":  "https://forced-vibration-resonance-decibel.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Forced-Vibration-Resonance-Decibel-Scale-Harmonic-Acoustics-Studio",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "acoustics",
+                                                                                 "resonance",
+                                                                                 "waves"
+                                                                             ],
+                                                                  "updatedAt":  "2026-11-14"
+                                                              },
+                                                              {
+                                                                  "repo":  "Stretched-String-Sonometer-Organ-Pipe-Air-Column-Studio",
+                                                                  "title":  "Stretched String Sonometer \u0026 Organ Pipe Air Column",
+                                                                  "description":  "Stretched String Sonometer \u0026 Organ Pipe Air Column Studio",
+                                                                  "liveUrl":  "https://stretched-string-sonometer-organ-pi.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Stretched-String-Sonometer-Organ-Pipe-Air-Column-Studio",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "acoustics",
+                                                                                 "standing-waves",
+                                                                                 "waves"
+                                                                             ],
+                                                                  "updatedAt":  "2026-11-14"
+                                                              }
+                                                          ]
+                                            }
+                                        ]
+                     },
+                     {
+                         "id":  "08-ideal-gas-and-thermodynamics",
+                         "number":  "08",
+                         "title":  "Ideal Gas, Kinetic Theory \u0026 Thermodynamics",
+                         "shortTitle":  "Gas \u0026 Thermodynamics",
+                         "icon":  "fa-temperature-half",
+                         "accent":  "#f97316",
+                         "summary":  "Piston-chamber gas laws, ideal vs real gas postulates, Maxwell-Boltzmann speed distribution, equipartition, hygrometry, and thermometry.",
+                         "subfolders":  [
+                                            {
+                                                "id":  "gas-laws-and-kinetic-theory",
+                                                "title":  "Gas Laws \u0026 Kinetic Theory",
+                                                "icon":  "fa-atom",
+                                                "items":  [
+                                                              {
+                                                                  "repo":  "Gas-Laws-Interactive-Piston-Chamber-Studio",
+                                                                  "title":  "Gas Laws \u0026 Interactive Piston Chamber Studio",
+                                                                  "description":  "Gas Laws \u0026 Interactive Piston Chamber Studio",
+                                                                  "liveUrl":  "https://gas-laws-interactive-piston-chamber.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Gas-Laws-Interactive-Piston-Chamber-Studio",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "gas-laws",
+                                                                                 "ideal-gas",
+                                                                                 "thermodynamics"
+                                                                             ],
+                                                                  "updatedAt":  "2026-11-14"
+                                                              },
+                                                              {
+                                                                  "repo":  "Ideal-vs-Real-Gas-Kinetic-Postulates-Studio",
+                                                                  "title":  "Ideal vs Real Gas \u0026 Kinetic Postulates Studio",
+                                                                  "description":  "Ideal vs Real Gas \u0026 Kinetic Postulates Studio",
+                                                                  "liveUrl":  "https://ideal-vs-real-gas-kinetic-postulate.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Ideal-vs-Real-Gas-Kinetic-Postulates-Studio",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "ideal-gas",
+                                                                                 "kinetic-theory",
+                                                                                 "thermodynamics"
+                                                                             ],
+                                                                  "updatedAt":  "2026-11-14"
+                                                              },
+                                                              {
+                                                                  "repo":  "Kinetic-Theory-of-Gases-Speed-Distribution-Mean-Free-Path",
+                                                                  "title":  "Kinetic Theory, Speed Distribution \u0026 Mean Free Path",
+                                                                  "description":  "Kinetic Theory of Gases, Speed Distribution \u0026 Mean Free Path",
+                                                                  "liveUrl":  "https://kinetic-theory-of-gases-speed-distr.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Kinetic-Theory-of-Gases-Speed-Distribution-Mean-Free-Path",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "kinetic-theory",
+                                                                                 "maxwell-boltzmann",
+                                                                                 "thermodynamics"
+                                                                             ],
+                                                                  "updatedAt":  "2026-11-14"
+                                                              },
+                                                              {
+                                                                  "repo":  "Degrees-of-Freedom-Equipartition-of-Energy-Studio",
+                                                                  "title":  "Degrees of Freedom \u0026 Equipartition of Energy",
+                                                                  "description":  "Degrees of Freedom \u0026 Equipartition of Energy Studio",
+                                                                  "liveUrl":  null,
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Degrees-of-Freedom-Equipartition-of-Energy-Studio",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "equipartition",
+                                                                                 "kinetic-theory",
+                                                                                 "thermodynamics"
+                                                                             ],
+                                                                  "updatedAt":  "2026-11-14"
+                                                              }
+                                                          ]
+                                            },
+                                            {
+                                                "id":  "hygrometry-and-thermometry",
+                                                "title":  "Hygrometry \u0026 Thermometry",
+                                                "icon":  "fa-cloud-rain",
+                                                "items":  [
+                                                              {
+                                                                  "repo":  "Saturated-vs-Unsaturated-Vapor-Pressure-Dew-Point-Relative-Humidity-Studio",
+                                                                  "title":  "Vapor Pressure, Dew Point \u0026 Relative Humidity",
+                                                                  "description":  "Saturated vs Unsaturated Vapor Pressure, Dew Point \u0026 Relative Humidity Studio",
+                                                                  "liveUrl":  "https://saturated-vs-unsaturated-vapor-pres.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Saturated-vs-Unsaturated-Vapor-Pressure-Dew-Point-Relative-Humidity-Studio",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "thermodynamics",
+                                                                                 "vapor-pressure",
+                                                                                 "hygrometry"
+                                                                             ],
+                                                                  "updatedAt":  "2026-11-15"
+                                                              },
+                                                              {
+                                                                  "repo":  "Wet-Dry-Bulb-Hygrometer-Dew-Point-Atmospheric-Hygrometry-Studio",
+                                                                  "title":  "Wet \u0026 Dry Bulb Hygrometer \u0026 Dew Point Studio",
+                                                                  "description":  "Wet \u0026 Dry Bulb Hygrometer, Dew Point \u0026 Atmospheric Hygrometry Studio",
+                                                                  "liveUrl":  "https://wet-dry-bulb-hygrometer-dew-point.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Wet-Dry-Bulb-Hygrometer-Dew-Point-Atmospheric-Hygrometry-Studio",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "dew-point",
+                                                                                 "hygrometry",
+                                                                                 "thermodynamics"
+                                                                             ],
+                                                                  "updatedAt":  "2026-11-17"
+                                                              },
+                                                              {
+                                                                  "repo":  "Thermal-Equilibrium-Zeroth-Law-Thermometry-Calibration-Studio",
+                                                                  "title":  "Thermal Equilibrium, Zeroth Law \u0026 Thermometry",
+                                                                  "description":  "Thermal Equilibrium, Zeroth Law \u0026 Thermometry Calibration Studio",
+                                                                  "liveUrl":  "https://thermal-equilibrium-zeroth-law-scal.vercel.app",
+                                                                  "repoUrl":  "https://github.com/piashoverflow/Thermal-Equilibrium-Zeroth-Law-Thermometry-Calibration-Studio",
+                                                                  "isPrivate":  false,
+                                                                  "language":  "TypeScript",
+                                                                  "topics":  [
+                                                                                 "thermodynamics",
+                                                                                 "thermometry",
+                                                                                 "zeroth-law"
+                                                                             ],
+                                                                  "updatedAt":  "2026-11-20"
+                                                              }
+                                                          ]
+                                            }
+                                        ]
+                     }
+                 ]
+}
