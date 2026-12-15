@@ -13,8 +13,8 @@ timezone: Asia/Dhaka
 title: Piash Overflow
 tagline: Engineering • Research • Thoughts
 description: >-
-  Personal blog by Shamsuddin Piash — Mechanical Engineering student,
-  interested in composites, FGM structures, and automotive engineering.
+  Personal blog by Shamsuddin Piash — Mechanical Engineering graduate (BUET '25),
+  researching composites, FGM structures, FEA optimization, and interactive physics simulations.
 
 url: "https://piashoverflow.github.io"
 
@@ -29,7 +29,7 @@ social:
   email: mohammadshamsuddinpiash0722@gmail.com
   links:
     - https://github.com/piashoverflow
-    - https://linkedin.com/in/shamsuddin-piash
+    - https://www.linkedin.com/in/piashoverflow
 
 # SEO verification (keep empty unless you add them)
 webmaster_verifications:

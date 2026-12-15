@@ -46,7 +46,8 @@ Alongside engineering research, I have spent over **5 years** as a Senior Physic
 ### Explore More
 
 - 🌐 **[Main Portfolio & Interactive Simulator](/)**
+- ⚛️ **[55 Interactive Physics Simulations](/projects/)**
 - 📄 **[Download Curriculum Vitae (PDF)](/assets/docs/Shamsuddin_Piash_CV.pdf)**
 - 🐙 **[GitHub: @piashoverflow](https://github.com/piashoverflow)**
-- 💼 **[LinkedIn: Shamsuddin Piash](https://linkedin.com/in/shamsuddin-piash)**
+- 💼 **[LinkedIn: Shamsuddin Piash](https://www.linkedin.com/in/piashoverflow)**
 - ✉️ **Email:** [mohammadshamsuddinpiash0722@gmail.com](mailto:mohammadshamsuddinpiash0722@gmail.com)
