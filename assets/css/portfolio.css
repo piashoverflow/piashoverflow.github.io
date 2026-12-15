@@ -2217,6 +2217,14 @@ canvas#sim-canvas {
   border: none;
 }
 
+.research-grid > *,
+.projects-grid > *,
+.skills-grid > *,
+.metrics-grid > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
 .research-grid-asymmetric {
   grid-template-columns: 1.2fr 0.8fr;
 }
