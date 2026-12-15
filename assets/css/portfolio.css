@@ -10,15 +10,18 @@
   /* Color Palette - Dark Mode (Default) */
   --bg-base: #070b14;
   --bg-surface: #0d1527;
+  --bg-surface-elevated: rgba(30, 41, 59, 0.72);
   --bg-card: rgba(15, 23, 42, 0.72);
   --bg-card-hover: rgba(30, 41, 59, 0.85);
   --bg-glass: rgba(13, 21, 39, 0.75);
   
   --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-light: rgba(255, 255, 255, 0.14);
   --border-card: rgba(255, 255, 255, 0.1);
   --border-glow: rgba(56, 189, 248, 0.35);
 
   --text-primary: #f8fafc;
+  --text-regular: #cbd5e1;
   --text-secondary: #94a3b8;
   --text-muted: #64748b;
   --text-bright: #ffffff;
@@ -57,15 +60,18 @@
 [data-theme="light"] {
   --bg-base: #f8fafc;
   --bg-surface: #ffffff;
-  --bg-card: rgba(255, 255, 255, 0.88);
+  --bg-surface-elevated: #f1f5f9;
+  --bg-card: rgba(255, 255, 255, 0.92);
   --bg-card-hover: #ffffff;
-  --bg-glass: rgba(255, 255, 255, 0.85);
+  --bg-glass: rgba(255, 255, 255, 0.88);
 
   --border-subtle: rgba(15, 23, 42, 0.08);
+  --border-light: rgba(15, 23, 42, 0.14);
   --border-card: rgba(15, 23, 42, 0.09);
   --border-glow: rgba(2, 132, 199, 0.35);
 
   --text-primary: #0f172a;
+  --text-regular: #334155;
   --text-secondary: #475569;
   --text-muted: #64748b;
   --text-bright: #020617;
@@ -227,6 +233,20 @@ code, .font-mono {
   color: #ffffff;
   font-weight: 800;
   font-size: 1.1rem;
+  box-shadow: 0 4px 12px rgba(2, 132, 199, 0.28);
+  flex-shrink: 0;
+}
+
+.brand-icon .brand-gear-svg {
+  width: 24px;
+  height: 24px;
+  display: block;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.brand-logo:hover .brand-gear-svg {
+  transform: rotate(60deg);
+}
   box-shadow: var(--shadow-glow);
 }
 
@@ -2195,6 +2215,98 @@ canvas#sim-canvas {
   width: 100%;
   height: 100%;
   border: none;
+}
+
+.research-grid-asymmetric {
+  grid-template-columns: 1.2fr 0.8fr;
+}
+
+.research-grid-two-col {
+  grid-template-columns: 1fr 1fr;
+}
+
+@media (max-width: 1024px) {
+  .research-grid-asymmetric,
+  .research-grid-two-col {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .subpage-hero {
+    padding: 6.25rem 0 2.75rem;
+  }
+  .subpage-lead {
+    font-size: 1rem;
+  }
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+  .footer-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem 1.1rem;
+  }
+  .cv-action-bar {
+    padding: 0.9rem 1rem;
+  }
+  .cv-action-group {
+    width: 100%;
+  }
+  .cv-action-group .btn-primary,
+  .cv-action-group .btn-secondary {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+  .cv-paper-container {
+    padding: 1.5rem 1.15rem;
+  }
+  .cv-paper-container .cv-name {
+    font-size: 1.55rem;
+  }
+  .cv-paper-container .cv-contacts {
+    font-size: 0.78rem;
+    overflow-wrap: anywhere;
+  }
+  .cv-entry-row,
+  .cv-entry-sub {
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+  .pdf-viewer-wrap {
+    height: 520px;
+  }
+  .research-card,
+  .pedagogy-pillar,
+  .math-card {
+    padding: 1.25rem !important;
+  }
+  .math-formula-box {
+    font-size: 0.88rem;
+    padding: 0.8rem 0.75rem;
+  }
+  .spec-table th,
+  .spec-table td {
+    padding: 0.7rem 0.75rem;
+    font-size: 0.82rem;
+  }
+  .simulator-card {
+    padding: 1.25rem !important;
+  }
+  .hero-actions {
+    width: 100%;
+  }
+  .hero-actions a,
+  .hero-actions button {
+    width: 100%;
+    justify-content: center;
+  }
 }
 
 /* Print Optimization */

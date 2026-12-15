@@ -20,12 +20,9 @@
 
   function initTheme() {
     const savedTheme = localStorage.getItem('site-theme');
-    if (savedTheme) {
+    if (savedTheme === 'dark' || savedTheme === 'light') {
       document.documentElement.setAttribute('data-theme', savedTheme);
       updateThemeIcon(savedTheme);
-    } else if (prefersDark.matches) {
-      document.documentElement.setAttribute('data-theme', 'dark');
-      updateThemeIcon('dark');
     } else {
       document.documentElement.setAttribute('data-theme', 'light');
       updateThemeIcon('light');

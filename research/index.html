@@ -2,7 +2,7 @@
 layout: null
 ---
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -22,7 +22,7 @@ layout: null
   <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/img/favicon-32x32.png' | relative_url }}">
   <link rel="apple-touch-icon" sizes="180x180" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}">
   <link rel="manifest" href="{{ '/site.webmanifest' | relative_url }}">
-  <meta name="theme-color" content="#090d16">
+  <meta name="theme-color" content="#f8fafc">
 
   <!-- Fonts & Styles -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
@@ -40,7 +40,11 @@ layout: null
   <header class="site-nav" id="site-nav">
     <div class="container nav-container">
       <a href="{{ '/' | relative_url }}" class="brand-logo" aria-label="Shamsuddin Piash">
-        <div class="brand-icon">SP</div>
+        <div class="brand-icon" aria-hidden="true">
+          <svg class="brand-gear-svg" viewBox="0 0 32 32" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" d="M13.5 3h5l.8 3.2a10.2 10.2 0 0 1 2.4 1l2.8-1.7 3.5 3.5-1.7 2.8a10.2 10.2 0 0 1 1 2.4L30.5 15v5l-3.2.8a10.2 10.2 0 0 1-1 2.4l1.7 2.8-3.5 3.5-2.8-1.7a10.2 10.2 0 0 1-2.4 1L18.5 32h-5l-.8-3.2a10.2 10.2 0 0 1-2.4-1l-2.8 1.7-3.5-3.5 1.7-2.8a10.2 10.2 0 0 1-1-2.4L1.5 20v-5l3.2-.8a10.2 10.2 0 0 1 1-2.4L4 9l3.5-3.5 2.8 1.7a10.2 10.2 0 0 1 2.4-1L13.5 3Zm2.5 8.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12Zm0 3a3 3 0 1 1 0 6 3 3 0 0 1 0-6Z" transform="translate(0 -1.5)"/>
+          </svg>
+        </div>
         <div class="brand-text">piash<span>overflow</span></div>
       </a>
 
@@ -58,7 +62,7 @@ layout: null
 
       <div class="nav-actions">
         <button id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Switch Theme">
-          <i class="fas fa-sun"></i>
+          <i class="fas fa-moon"></i>
         </button>
         <a href="{{ '/assets/docs/Shamsuddin_Piash_CV.pdf' | relative_url }}" class="btn-cta-nav" target="_blank" rel="noopener noreferrer">
           <i class="fas fa-file-pdf"></i> CV (PDF)
@@ -112,7 +116,7 @@ layout: null
           </p>
         </div>
 
-        <div class="research-grid" style="grid-template-columns: 1.2fr 0.8fr; margin-bottom: 3rem;">
+        <div class="research-grid research-grid-asymmetric" style="margin-bottom: 3rem;">
           <div class="research-card tilt-card glow-card-pulse" style="padding: 2.2rem;">
             <h3 style="color: var(--accent-cyan); font-size: 1.35rem; margin-bottom: 1rem;">
               <i class="fas fa-cogs"></i> Problem Formulation & Engineering Challenge
@@ -187,7 +191,7 @@ layout: null
           </p>
         </div>
 
-        <div class="research-grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); margin-top: 2rem;">
+        <div class="research-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); margin-top: 2rem;">
           <!-- Law 1: Exponential -->
           <div class="math-card tilt-card">
             <div class="math-card-header">
